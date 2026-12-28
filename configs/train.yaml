@@ -1,0 +1,3 @@
+languages: [en, hi, mr, ta, te, kn]
+base_npmi_beta: 1.2
+vocab_size: 10176

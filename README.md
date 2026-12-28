@@ -1,22 +1,19 @@
 # monolith_affixdp
 
-Personal GitHub home for **AffixDP** — morphology-biased DP on a frozen NPMI vocabulary.
+**AffixDP** — mine affix evidence, then encode with morphology-biased dynamic programming on a frozen NPMI vocab (typically beta `1.2`).
 
-## Status
+## Package
 
-Repository scaffold. Implementation lands in the next commit.
+`src/affix_dp/` — `AffixDPTokenizer`, `mine_affix_bundle`.
 
-## Layout
+## Install / train
 
-```text
-src/           # package
-scripts/
-tests/
-docs/
-configs/
-data/fixtures/
-artifacts/
+```bash
+pip install -e ".[dev]"
+python scripts/train_affixdp.py
 ```
+
+Config: `configs/train.yaml`. Notes: `docs/research.md`.
 
 ## License
 
